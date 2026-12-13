@@ -87,7 +87,6 @@ node make-video.js ./media --key sk-xxx --aspect 169 --style steady
 | `--features "…"` | 照片里看得见的特征 | 空 |
 | `--style` | `ad` / `female` / `recite` / `steady` / `young` / `dongbei` | `ad` |
 | `--aspect` | `916` 竖屏 / `169` 横屏 | `916` |
-| `--shots 5` | 镜头数 | 按素材数量，最少 5 |
 | `--out 目录` | 输出位置 | 素材文件夹里的 `output/` |
 
 ---
