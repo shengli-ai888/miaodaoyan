@@ -1,0 +1,4 @@
+{
+  "_说明": "把这个文件复制成 config.local.json，填上你自己的 DeepSeek Key 就能用（也可以直接命令行 --key sk-xxxx，或环境变量 DS_KEY）",
+  "DS_KEY": "sk-在这里填你自己的"
+}
